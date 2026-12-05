@@ -1,5 +1,5 @@
 {
- "atualizado_em": "04/12/2026 11:21",
+ "atualizado_em": "04/12/2026 21:07",
  "whatsapp": "5527981050392",
  "total_base": 1592,
  "itens": [
@@ -172,6 +172,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 10,
@@ -183,7 +187,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -293,6 +297,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -304,7 +312,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -382,6 +390,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -393,7 +405,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -467,6 +479,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -478,7 +494,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -560,6 +576,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 5,
@@ -571,7 +591,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -649,6 +669,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -660,7 +684,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "aberta"
   },
@@ -843,6 +867,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 19,
@@ -854,7 +882,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -934,7 +962,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2210831.98,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -1019,6 +1065,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1030,7 +1080,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -1202,6 +1252,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1213,7 +1267,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -1288,7 +1342,7 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "20/11/2026",
@@ -1297,20 +1351,33 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 449170.51,
     "valor_estimado": 449170.51,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 0.0,
+    "vencedores": [
+     {
+      "cnpj": "57623761000117",
+      "nome": "DNP TERRAPLENAGEM E PAVIMENTADORA FORESTO LTDA",
+      "porte": "Demais",
+      "valor": 449170.51,
+      "itens": 1,
+      "data": "2026-11-17"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "MRDF-MG-10-112026",
@@ -1449,8 +1516,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 78,
+    "itens_com_resultado": 78,
+    "valor_homologado": 121500.0,
+    "valor_estimado": 124834.37,
+    "desconto_pct": 2.67,
+    "vencedores": [
+     {
+      "cnpj": "34538510000139",
+      "nome": "MINAS ENGENHARIA E NEGOCIOS IMOBILIARIOS LTDA",
+      "porte": "ME",
+      "valor": 121499.99530000002,
+      "itens": 78,
+      "data": "2026-11-25"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "DOU-aa0089e474693d892056",
@@ -1526,6 +1620,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1537,7 +1635,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -1615,6 +1713,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1626,7 +1728,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -1704,6 +1806,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1715,7 +1821,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -1789,6 +1895,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1800,7 +1910,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "aberta"
   },
@@ -1878,6 +1988,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -1889,7 +2003,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2057,6 +2171,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2068,7 +2186,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2142,6 +2260,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2153,7 +2275,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2294,6 +2416,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2305,7 +2431,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2383,6 +2509,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 5,
@@ -2394,7 +2524,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2478,6 +2608,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2489,7 +2623,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2558,7 +2692,7 @@
     "n_lotes": 1
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "fracassada",
     "checagens": [
      {
       "em": "20/11/2026",
@@ -2567,6 +2701,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "fracassada"
      }
     ],
     "n_itens": 1,
@@ -2576,11 +2714,11 @@
     "desconto_pct": null,
     "vencedores": [],
     "situacoes_itens": [
-     "em andamento"
+     "fracassado"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-18313825000121-1-000135-2026",
@@ -2656,6 +2794,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 15,
@@ -2667,7 +2809,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2741,6 +2883,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2752,7 +2898,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2837,6 +2983,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2848,7 +2998,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -2926,6 +3076,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -2937,7 +3091,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3011,6 +3165,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -3022,7 +3180,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3100,6 +3258,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -3111,7 +3273,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3185,6 +3347,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 4,
@@ -3196,7 +3362,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3282,6 +3448,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -3293,7 +3463,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3383,6 +3553,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 4,
@@ -3394,7 +3568,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3476,6 +3650,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 24,
@@ -3487,7 +3665,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3556,7 +3734,7 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "20/11/2026",
@@ -3565,20 +3743,33 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 12,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 12,
+    "valor_homologado": 353642.32,
     "valor_estimado": 471214.38,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 24.95,
+    "vencedores": [
+     {
+      "cnpj": "27492249000118",
+      "nome": "LANZA INFRAESTRUTURA LTDA",
+      "porte": "ME",
+      "valor": 353642.32,
+      "itens": 12,
+      "data": "2026-12-04"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-66232547000120-1-000093-2026",
@@ -3658,6 +3849,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 37,
@@ -3669,7 +3864,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -3841,6 +4036,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -3852,7 +4051,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4034,6 +4233,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 2,
@@ -4045,7 +4248,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4216,6 +4419,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -4227,7 +4434,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4418,6 +4625,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -4429,7 +4640,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4501,7 +4712,7 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "20/11/2026",
@@ -4510,20 +4721,33 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 211095.52,
     "valor_estimado": 235904.36,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 10.52,
+    "vencedores": [
+     {
+      "cnpj": "24972311000180",
+      "nome": "PRE MOLDADOS PAULICEIA LTDA",
+      "porte": "Demais",
+      "valor": 211095.52,
+      "itens": 1,
+      "data": "2026-11-27"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-20356762000132-1-000060-2026",
@@ -4708,6 +4932,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -4719,7 +4947,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4797,6 +5025,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -4808,7 +5040,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -4992,6 +5224,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -5003,7 +5239,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "aberta"
   },
@@ -5081,6 +5317,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -5092,7 +5332,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -5239,6 +5479,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 6,
@@ -5250,7 +5494,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -5324,6 +5568,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -5335,7 +5583,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -5485,6 +5733,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -5496,7 +5748,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -5753,6 +6005,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 2,
@@ -5764,7 +6020,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -5833,7 +6089,7 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "20/11/2026",
@@ -5842,20 +6098,33 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 2899900.0,
     "valor_estimado": 3250595.88,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 10.79,
+    "vencedores": [
+     {
+      "cnpj": "08961340000190",
+      "nome": "GRAMS EMPREENDIMENTOS LTDA",
+      "porte": "Demais",
+      "valor": 2899900.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-18178400000157-1-000220-2026",
@@ -6029,6 +6298,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -6040,7 +6313,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6118,6 +6391,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -6129,7 +6406,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6207,6 +6484,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 19,
@@ -6218,7 +6499,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6302,6 +6583,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 15,
@@ -6313,7 +6598,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6387,6 +6672,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 4,
@@ -6398,7 +6687,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6475,6 +6764,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 8,
@@ -6486,7 +6779,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6669,6 +6962,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -6680,7 +6977,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6754,6 +7051,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -6765,7 +7066,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6839,6 +7140,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -6850,7 +7155,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -6919,6 +7224,10 @@
     "checagens": [
      {
       "em": "27/11/2026",
+      "erro": "pncp indisponível"
+     },
+     {
+      "em": "04/12/2026",
       "erro": "pncp indisponível"
      }
     ]
@@ -6991,6 +7300,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7002,7 +7315,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7076,6 +7389,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 2,
@@ -7087,7 +7404,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7261,6 +7578,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7272,7 +7593,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7348,6 +7669,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7359,7 +7684,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7625,6 +7950,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7636,7 +7965,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7775,6 +8104,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7786,7 +8119,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -7860,6 +8193,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -7871,7 +8208,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8035,6 +8372,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -8046,7 +8387,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8111,25 +8452,38 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 180000.0,
     "valor_estimado": 290567.17,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 38.05,
+    "vencedores": [
+     {
+      "cnpj": "39652072000159",
+      "nome": "WM CAJOBI TERRAPLANAGEM E CONSTRUCOES LTDA",
+      "porte": "EPP",
+      "valor": 180000.0,
+      "itens": 1,
+      "data": "2026-11-26"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "EFF-8220143",
@@ -8207,6 +8561,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 8,
@@ -8218,7 +8576,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8298,6 +8656,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -8309,7 +8671,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8633,6 +8995,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -8644,7 +9010,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8733,6 +9099,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -8744,7 +9114,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -8813,25 +9183,38 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 388562.95,
     "valor_estimado": 517944.79,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 24.98,
+    "vencedores": [
+     {
+      "cnpj": "42192677000119",
+      "nome": "LCA INFRAESTRUTURA E MINERACAO LTDA",
+      "porte": "Demais",
+      "valor": 388562.95,
+      "itens": 1,
+      "data": "2026-12-01"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-18602029000109-1-000071-2026",
@@ -8988,6 +9371,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -8999,7 +9386,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -9142,6 +9529,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -9153,7 +9544,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -9239,6 +9630,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -9250,7 +9645,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -9389,6 +9784,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -9400,7 +9799,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -9546,6 +9945,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -9557,7 +9960,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -9689,25 +10092,38 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 342000.0,
     "valor_estimado": 506241.32,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 32.44,
+    "vencedores": [
+     {
+      "cnpj": "11077551000170",
+      "nome": "EMAV INFRAESTRUTURA LTDA",
+      "porte": "Demais",
+      "valor": 342000.0,
+      "itens": 1,
+      "data": "2026-12-04"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-18338285000130-1-000098-2026",
@@ -9778,25 +10194,38 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 224300.0,
     "valor_estimado": 224367.66,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 0.03,
+    "vencedores": [
+     {
+      "cnpj": "05401407000144",
+      "nome": "PAVEL PAVIMENTADORA VERTENTES LTDA",
+      "porte": "Demais",
+      "valor": 224300.0,
+      "itens": 1,
+      "data": "2026-11-30"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-85361863000147-1-000157-2026",
@@ -9859,25 +10288,38 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "em julgamento",
+    "status": "homologada",
     "checagens": [
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
      }
     ],
     "n_itens": 1,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
+    "itens_com_resultado": 1,
+    "valor_homologado": 447400.0,
     "valor_estimado": 582834.06,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
+    "desconto_pct": 23.24,
+    "vencedores": [
+     {
+      "cnpj": "52359706000148",
+      "nome": "SULVIAS OBRAS E CONSTRUCOES LTDA",
+      "porte": "EPP",
+      "valor": 447400.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     }
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "julgamento"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-78121985000109-1-000117-2026",
@@ -9945,6 +10387,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -9956,7 +10402,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -10030,6 +10476,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -10041,7 +10491,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -10118,6 +10568,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -10129,7 +10583,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "aberta"
   },
@@ -10203,6 +10657,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -10214,7 +10672,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -10292,6 +10750,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -10303,7 +10765,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -10380,6 +10842,10 @@
      {
       "em": "27/11/2026",
       "status": "em julgamento"
+     },
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
      }
     ],
     "n_itens": 1,
@@ -10391,7 +10857,7 @@
     "situacoes_itens": [
      "em andamento"
     ],
-    "atualizado_em": "27/11/2026 20:57"
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "julgamento"
   },
@@ -10561,7 +11027,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1118761.9,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -10628,7 +11112,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 312943.36,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -10695,8 +11197,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 1,
+    "valor_homologado": 207882.36,
+    "valor_estimado": 348789.75,
+    "desconto_pct": 40.4,
+    "vencedores": [
+     {
+      "cnpj": "03565065000172",
+      "nome": "HP ENGENHARIA LTDA",
+      "porte": "Demais",
+      "valor": 207882.36,
+      "itens": 1,
+      "data": "2026-12-01"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "PNCP-81648859000103-1-000966-2026",
@@ -10758,7 +11287,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1253532.81,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -10825,7 +11372,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1091274.27,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -10892,7 +11457,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 10154349.78,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "aberta"
   },
   {
@@ -10955,8 +11538,67 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 5,
+    "valor_homologado": 444887.2,
+    "valor_estimado": 500958.96,
+    "desconto_pct": 11.19,
+    "vencedores": [
+     {
+      "cnpj": "27118194000180",
+      "nome": "AF CONSTRUCOES E PAVIMENTACAO LTDA",
+      "porte": "Demais",
+      "valor": 444887.2,
+      "itens": 1,
+      "data": "2026-12-03"
+     },
+     {
+      "cnpj": "05895635000118",
+      "nome": "JR CONSTRUCOES E TERRAPLENAGEM LTDA EPP",
+      "porte": "Demais",
+      "valor": 0.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     },
+     {
+      "cnpj": "33013393000127",
+      "nome": "ROTA ENGENHARIA E AEROPORTOS LTDA",
+      "porte": "Demais",
+      "valor": 0.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     },
+     {
+      "cnpj": "03823578000136",
+      "nome": "PAVIMENTADORA ALFA LTDA",
+      "porte": "Demais",
+      "valor": 0.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     },
+     {
+      "cnpj": "12218083000179",
+      "nome": "BCL INFRAESTRUTURA LTDA.",
+      "porte": "Demais",
+      "valor": 0.0,
+      "itens": 1,
+      "data": "2026-12-03"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "EFF-8232383",
@@ -11028,7 +11670,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 7647579.88,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11101,8 +11761,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 1,
+    "valor_homologado": 797775.72,
+    "valor_estimado": 797775.72,
+    "desconto_pct": 0.0,
+    "vencedores": [
+     {
+      "cnpj": "57623761000117",
+      "nome": "D.N.P.TERRAPLENAGEM E PAV.FORESTO LTDA",
+      "porte": "Demais",
+      "valor": 797775.72,
+      "itens": 1,
+      "data": "2026-12-02"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "BLL-C-3532058-a2b8-00006026",
@@ -11231,7 +11918,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 326251.43,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11298,7 +12003,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 237208.1,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11361,8 +12084,51 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 3,
+    "itens_com_resultado": 9,
+    "valor_homologado": 1480000.0,
+    "valor_estimado": 1582858.55,
+    "desconto_pct": 6.5,
+    "vencedores": [
+     {
+      "cnpj": "72123631000109",
+      "nome": "SUICA ADMINISTRADORA DE BENS LTDA",
+      "porte": "Demais",
+      "valor": 1480000.0,
+      "itens": 3,
+      "data": "2026-12-01"
+     },
+     {
+      "cnpj": "09135199000130",
+      "nome": "TERKUNZ - TERRAPLANAGEM LTDA",
+      "porte": "ME",
+      "valor": 0.0,
+      "itens": 3,
+      "data": "2026-12-01"
+     },
+     {
+      "cnpj": "22170933000160",
+      "nome": "DAROS CONSTRUTORA LTDA",
+      "porte": "ME",
+      "valor": 0.0,
+      "itens": 3,
+      "data": "2026-12-01"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "PNCP-21325226000132-1-000025-2026",
@@ -11496,7 +12262,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 2,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 819165.5,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11563,7 +12347,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 5117118.24,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11638,8 +12440,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 1,
+    "valor_homologado": 349049.74,
+    "valor_estimado": 354069.12,
+    "desconto_pct": 1.42,
+    "vencedores": [
+     {
+      "cnpj": "07855006000190",
+      "nome": "SULPAV TERRAPLANAGEM E CONSTRUCOES LTDA",
+      "porte": "Demais",
+      "valor": 349049.74,
+      "itens": 1,
+      "data": "2026-12-01"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "PNCP-18241349000180-1-000178-2026",
@@ -11701,7 +12530,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 6,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1512220.36,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11764,7 +12611,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2458712.43,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11831,7 +12696,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2019182.21,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11898,7 +12781,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 44,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 965218.64,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -11965,7 +12866,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 16179908.86,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12032,7 +12951,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 2,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1746784.05,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12162,7 +13099,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 4059105.39,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12232,7 +13187,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 223394.61,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12299,7 +13272,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 271210.32,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12439,7 +13430,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 7439904.17,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12506,7 +13515,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1832637.9,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12580,8 +13607,23 @@
     "n_lotes": 0
    },
    "resultado": {
-    "status": "revogada",
-    "origem": "situação informada pela fonte oficial"
+    "status": "anulada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "anulada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 5820689.75,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "anulado/revogado/cancelado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "concluida"
   },
@@ -12649,7 +13691,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 4817488.21,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12722,7 +13782,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1054150.37,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -12795,8 +13873,26 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "fracassada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "fracassada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 3892682.34,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "fracassado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "EFF-8241202",
@@ -12862,8 +13958,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 1,
+    "valor_homologado": 409325.04,
+    "valor_estimado": 610932.89,
+    "desconto_pct": 33.0,
+    "vencedores": [
+     {
+      "cnpj": "49575529000122",
+      "nome": "TCL PRESTADORA DE SERVIÇOS LTDA",
+      "porte": "Demais",
+      "valor": 409325.0363,
+      "itens": 1,
+      "data": "2026-12-03"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "EFF-8238695",
@@ -12992,7 +14115,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 782075.78,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13059,7 +14200,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1711614.73,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13132,7 +14291,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 5950605.9,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13199,7 +14376,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2628755.08,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13262,7 +14457,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 4529730.72,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13335,7 +14548,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 349871.96,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13423,7 +14654,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 3523923.03,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13494,8 +14743,35 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "homologada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "homologada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 1,
+    "valor_homologado": 460000.0,
+    "valor_estimado": 598794.48,
+    "desconto_pct": 23.18,
+    "vencedores": [
+     {
+      "cnpj": "14054958000170",
+      "nome": "CONSTRUTORA J. MAIA LTDA",
+      "porte": "EPP",
+      "valor": 460000.0,
+      "itens": 1,
+      "data": "2026-12-02"
+     }
+    ],
+    "situacoes_itens": [
+     "homologado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "PNCP-76669324000189-1-000079-2026",
@@ -13570,8 +14846,23 @@
     "n_lotes": 1
    },
    "resultado": {
-    "status": "revogada",
-    "origem": "situação informada pela fonte oficial"
+    "status": "anulada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "anulada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": null,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "anulado/revogado/cancelado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
    },
    "fase": "concluida"
   },
@@ -13642,7 +14933,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 3091953.04,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13705,7 +15014,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 3483312.05,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13772,7 +15099,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 269885.38,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13839,7 +15184,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1180928.0,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -13906,7 +15269,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2069866.27,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14051,7 +15432,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 489168.71,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14122,7 +15521,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 12,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 1075850.84,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "aberta"
   },
   {
@@ -14195,7 +15612,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 114130.81,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14262,7 +15697,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 4619297.6,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14325,7 +15778,25 @@
     "lotes": [],
     "n_lotes": 1
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 969930.0,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14392,7 +15863,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 25,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 6237678.27,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14465,7 +15954,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 31606949.76,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14532,7 +16039,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 55,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 236021.96,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14599,7 +16124,25 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
+   "resultado": {
+    "status": "em julgamento",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "em julgamento"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 686574.18,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "em andamento"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
    "fase": "julgamento"
   },
   {
@@ -14735,8 +16278,26 @@
     "lotes": [],
     "n_lotes": 0
    },
-   "resultado": null,
-   "fase": "julgamento"
+   "resultado": {
+    "status": "fracassada",
+    "checagens": [
+     {
+      "em": "04/12/2026",
+      "status": "fracassada"
+     }
+    ],
+    "n_itens": 1,
+    "itens_com_resultado": 0,
+    "valor_homologado": null,
+    "valor_estimado": 2446915.45,
+    "desconto_pct": null,
+    "vencedores": [],
+    "situacoes_itens": [
+     "fracassado"
+    ],
+    "atualizado_em": "04/12/2026 21:00"
+   },
+   "fase": "concluida"
   },
   {
    "id": "EFF-8255239",
@@ -15379,8 +16940,8 @@
    "orgao": "SAMAE JARAGUA DO SUL - SC",
    "municipio": "Jaraguá do Sul",
    "uf": "SC",
-   "data": "04/12/2026",
-   "hora": "09:00",
+   "data": "18/12/2026",
+   "hora": "08:45",
    "objeto": "CONTRATAÇÃO DE EMPRESA PARA SERVIÇO DE REPAVIMENTAÇÃO ASFÁLTICA EM TRECHOS DESCONTÍNUOS (TAPA-BURACO) E CONTÍNUOS E EXECUÇÃO DE FRESAGEM DE PAVIMENTO ASFÁLTICO",
    "modalidade": "Pregão Eletrônico",
    "srp": false,
@@ -15420,7 +16981,12 @@
    ],
    "link_licitacao": "https://pncp.gov.br/app/editais/84438381000185/2026/334",
    "portal": "PNCP",
-   "republicada": null,
+   "republicada": {
+    "de": "04/12/2026 08:45",
+    "para": "18/12/2026 08:45",
+    "detectada_em": "04/12/2026 20:54",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -24830,10 +26396,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 247/2026",
    "link_sistema": "",
@@ -24964,10 +26530,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 557/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98552903005572026",
@@ -25104,10 +26670,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 7/2026",
    "link_sistema": "https://licitanet.com.br/sessao/210148",
@@ -25173,10 +26739,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 19/2026",
    "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]OKtBsZilUmCWkJhAr_jflX_P7favKICIshitMZGqD8LXUJfcFJgrCeNSvc0DLfRnXXes5S4S1wodilmfXY/Wx1vFmQIHWI8ZqPr2WRe1cxE=",
@@ -25244,10 +26810,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 56/2026",
    "link_sistema": "https://app2.licitardigital.com.br/pesquisa/121174",
@@ -25605,10 +27171,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 10/2026",
    "link_sistema": "https://app2.ammlicita.org.br/pesquisa/121182",
@@ -25676,10 +27242,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 107/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98692103001072026",
@@ -25812,10 +27378,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 38/2026",
    "link_sistema": "www.e-compras.curitiba.pr.gov.br",
@@ -26079,10 +27645,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 23/2026",
    "link_sistema": null,
@@ -26556,10 +28122,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 13/2026",
    "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Rio-Pardo-de-Minas-1408/CPMP-13-2026-2026-528747",
@@ -27098,10 +28664,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Sim",
    "edital_sigla": "CE 15/2026",
    "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]tqicPa2KLKVnUoDOkREWvOuVaNSIchtJfsa/6uKg_5yHJfAHLiAP22e_IIwwpYctTIAjFqSHLOo6ZGO7abntQQ1QPICZf235wRwZ7qaggac=",
@@ -27173,10 +28739,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Maior desconto",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 15/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19501105000152026",
@@ -27197,8 +28763,8 @@
    "portal": "Comprasnet",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "estadual",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Juazeiro",
@@ -27209,8 +28775,21 @@
       "origem": "sede"
      }
     ],
-    "lotes": [],
-    "n_lotes": 0
+    "lotes": [
+     {
+      "num": 1,
+      "descricao": "Obras Civis de Pavimentação Asfáltica Obras Civis de Pavimentação Asfáltica - Pavimentação asfáltica com CBUQ – Região Norte",
+      "valor": 49387520.0,
+      "municipios": []
+     },
+     {
+      "num": 2,
+      "descricao": "Obras Civis de Pavimentação Asfáltica Obras Civis de Pavimentação Asfáltica - Pavimentação asfáltica com CBUQ – Região Sul",
+      "valor": 48977600.0,
+      "municipios": []
+     }
+    ],
+    "n_lotes": 2
    },
    "resultado": null,
    "fase": "aberta"
@@ -27240,10 +28819,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": null,
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Maior desconto",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 14/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19501105000142026",
@@ -27264,8 +28843,8 @@
    "portal": "Comprasnet",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "estadual",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Juazeiro",
@@ -27276,8 +28855,21 @@
       "origem": "sede"
      }
     ],
-    "lotes": [],
-    "n_lotes": 0
+    "lotes": [
+     {
+      "num": 1,
+      "descricao": "Obras Civis de Pavimentação Asfáltica Obras Civis de Pavimentação Asfáltica - Execução de capa asfáltica com CBUQ – Região Norte",
+      "valor": 49280700.0,
+      "municipios": []
+     },
+     {
+      "num": 2,
+      "descricao": "Obras Civis de Pavimentação Asfáltica Obras Civis de Pavimentação Asfáltica",
+      "valor": 49552440.0,
+      "municipios": []
+     }
+    ],
+    "n_lotes": 2
    },
    "resultado": null,
    "fase": "aberta"
