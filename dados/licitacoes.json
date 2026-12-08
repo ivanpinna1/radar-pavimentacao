@@ -1,5 +1,5 @@
 {
- "atualizado_em": "07/12/2026 11:10",
+ "atualizado_em": "07/12/2026 21:01",
  "whatsapp": "5527981050392",
  "total_base": 1651,
  "itens": [
@@ -20412,9 +20412,9 @@
    "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/76",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/117806",
    "links_extra": [],
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -26579,7 +26579,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -27027,7 +27027,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -27565,10 +27565,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Contratação semi-integrada",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Contratação semi-integrada",
    "docs_antecipados": null,
    "edital_sigla": "CE 7/2026",
    "link_sistema": "https://www.paraty.rj.gov.br/publicacoes-oficiais/editais/concorrencia-publica-no-0072026-pavimentacao-jabaquara",
@@ -28098,10 +28098,10 @@
    "pncp_erro_temporario": null,
    "forma": "Presencial",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 87/2026",
    "link_sistema": "",
@@ -28165,10 +28165,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 35/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93226403000352026",
@@ -28190,7 +28190,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Ressaquinha",
@@ -28198,11 +28198,11 @@
       "lat": -21.0642,
       "lon": -43.7598,
       "valor": 316125.7,
-      "origem": "sede"
+      "origem": "objeto"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -28232,10 +28232,10 @@
    "pncp_erro_temporario": null,
    "forma": "Presencial",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 3265/2026",
    "link_sistema": "",
@@ -28301,10 +28301,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Fechado",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Sim",
    "edital_sigla": "CE 17/2026",
    "link_sistema": "https://bnccompras.com/Process/ProcessView?param1=[gkz]AqcHd6_k2BWb12lufQSNtw9fTdgz7WrO644FVnvK_pU8ZG5dHvemVaGjFYRAaVYsn/j0DV5FXoyG9EXDL_OeQuzZHiFGe4YWe2BDR3j4aRw=",
@@ -28439,7 +28439,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -28463,8 +28463,8 @@
    "portal": "PNCP",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "estadual",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Ibiúna",
@@ -28475,8 +28475,39 @@
       "origem": "sede"
      }
     ],
-    "lotes": [],
-    "n_lotes": 0
+    "lotes": [
+     {
+      "num": 1,
+      "descricao": "LOTE 01",
+      "valor": 309812.94,
+      "municipios": []
+     },
+     {
+      "num": 2,
+      "descricao": "LOTE 02",
+      "valor": 151763.45,
+      "municipios": []
+     },
+     {
+      "num": 3,
+      "descricao": "LOTE 03",
+      "valor": 2687930.63,
+      "municipios": []
+     },
+     {
+      "num": 4,
+      "descricao": "LOTE 04",
+      "valor": 562188.97,
+      "municipios": []
+     },
+     {
+      "num": 5,
+      "descricao": "LOTE 05",
+      "valor": 872395.34,
+      "municipios": []
+     }
+    ],
+    "n_lotes": 5
    },
    "resultado": null,
    "fase": "aberta"
@@ -28646,7 +28677,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -28790,10 +28821,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "objeto",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 2/2026",
    "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50260",
@@ -28991,10 +29022,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 112/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98692103001122026",
@@ -29389,10 +29420,10 @@
    "pncp_erro_temporario": null,
    "forma": "Presencial",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 284/2026",
    "link_sistema": null,
@@ -29827,10 +29858,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Maior desconto",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 74/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19500403000742026",
@@ -29852,19 +29883,19 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
-      "nome": "Bom Jesus da Lapa",
+      "nome": "Irecê",
       "uf": "BA",
-      "lat": -13.2506,
-      "lon": -43.4108,
+      "lat": -11.3033,
+      "lon": -41.8535,
       "valor": 4331174.4,
-      "origem": "sede"
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
