@@ -1,5 +1,5 @@
 {
- "atualizado_em": "14/12/2026 10:45",
+ "atualizado_em": "14/12/2026 20:56",
  "whatsapp": "5527981050392",
  "total_base": 1887,
  "itens": [
@@ -19435,7 +19435,7 @@
    "orgao": "MUNICÍPIO DE RIO DO SUL",
    "municipio": "Rio do Sul",
    "uf": "SC",
-   "data": "16/12/2026",
+   "data": "13/01/2027",
    "hora": "13:30",
    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS DE RESTABELECIMENTO DA RODOVIA LAURO PAMPLONA, RIO DO SUL/SC (LOTES 01 E 02)",
    "modalidade": "Concorrência Eletrônica",
@@ -19478,8 +19478,8 @@
    "portal": "Licitar Digital",
    "republicada": {
     "de": "07/12/2026 13:30",
-    "para": "16/12/2026 13:30",
-    "detectada_em": "03/12/2026 20:54",
+    "para": "13/01/2027 13:30",
+    "detectada_em": "14/12/2026 20:54",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -22787,7 +22787,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "11/12/2026 20:54",
+   "pncp_erro_temporario": "14/12/2026 20:54",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -25079,9 +25079,9 @@
    "link_pncp": "https://pncp.gov.br/app/editais/44847663000111/2026/1032",
    "link_origem": "https://pncp.gov.br/app/editais/44847663000111/2026/1032",
    "links_extra": [],
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -26641,7 +26641,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": null,
+   "pncp_erro_temporario": "14/12/2026 20:54",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -30869,10 +30869,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto e Fechado",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 210/2026",
    "link_sistema": null,
@@ -32521,10 +32521,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 22/2026",
    "link_sistema": "https://app2.licitardigital.com.br/pesquisa/121884",
@@ -32588,10 +32588,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 247/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15405103002472026",
@@ -32613,19 +32613,19 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "federal",
     "municipios": [
      {
       "nome": "Viçosa",
-      "uf": "MG",
-      "lat": -20.7559,
-      "lon": -42.8742,
+      "uf": "RN",
+      "lat": -5.98253,
+      "lon": -37.9462,
       "valor": 974746.32,
-      "origem": "sede"
+      "origem": "objeto"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -32996,10 +32996,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Fornecimento e prestação de serviço associado",
+   "regime_fonte": "objeto",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 4/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93072005000042026",
@@ -33021,7 +33021,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Salvador",
@@ -33029,11 +33029,42 @@
       "lat": -12.9718,
       "lon": -38.5011,
       "valor": 153314242.64,
-      "origem": "sede"
+      "origem": "objeto"
      }
     ],
-    "lotes": [],
-    "n_lotes": 0
+    "lotes": [
+     {
+      "num": 1,
+      "descricao": "Emulsão Asfáltica aplicação: manutenção de emergência, preventivas ou corretiva, composição básica: misturas betuminosas com agregados, cor: preta, formulação: concreto asfáltico estocável, normas técnicas: dner me 107/1",
+      "valor": 27056001.9,
+      "municipios": []
+     },
+     {
+      "num": 2,
+      "descricao": "Emulsão Asfáltica aplicação: manutenção de emergência, preventivas ou corretiva, aspecto físico: pastoso, composição básica: cap 50/70 modificado, cor: preta Lote 2: correspondente às Prefeituras Bairro IV e VI ",
+      "valor": 34657998.8,
+      "municipios": []
+     },
+     {
+      "num": 3,
+      "descricao": "Emulsão Asfáltica aplicação: pavimentação e preparo de ruas e rodovias, aspecto físico: pastoso, composição básica: pedras, areia e cimento asfáltico, com cap 50/70, cor: preta, formulação: concreto betuminoso usinado a ",
+      "valor": 30847486.02,
+      "municipios": []
+     },
+     {
+      "num": 4,
+      "descricao": "Emulsão Asfáltica aplicação: pavimentação e preparo de ruas e rodovias, aspecto físico: pastoso, composição básica: pedras, areia e cimento asfáltico, com cap 50/70, cor: preta, formulação: concreto betuminoso usinado a ",
+      "valor": 38091799.6,
+      "municipios": []
+     },
+     {
+      "num": 5,
+      "descricao": "Emulsão Asfáltica aplicação: pavimentação e preparo de ruas e rodovias, aspecto físico: pastoso, composição básica: pedras, areia e cimento asfáltico, com cap 50/70, cor: preta, formulação: concreto betuminoso usinado a ",
+      "valor": 22660956.32,
+      "municipios": []
+     }
+    ],
+    "n_lotes": 5
    },
    "resultado": null,
    "fase": "aberta"
@@ -33483,10 +33514,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Contratação semi-integrada",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Contratação semi-integrada",
    "docs_antecipados": null,
    "edital_sigla": "CE 5/2026",
    "link_sistema": "https://licitanet.com.br/sessao/211063",
@@ -33550,10 +33581,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 29/2026",
    "link_sistema": "",
@@ -33571,7 +33602,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "São Vicente",
@@ -33579,11 +33610,11 @@
       "lat": -23.9574,
       "lon": -46.3883,
       "valor": 5945294.58,
-      "origem": "sede"
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -33747,10 +33778,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 34/2026",
    "link_sistema": null,
@@ -34634,7 +34665,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": null,
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -34772,10 +34803,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 17/2026",
    "link_sistema": null,
@@ -35769,10 +35800,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 69/2026",
    "link_sistema": null,
@@ -35836,10 +35867,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 45/2026",
    "link_sistema": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50398",
@@ -36849,7 +36880,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Santo Antônio do Grama",
@@ -36857,7 +36888,7 @@
       "lat": -20.3185,
       "lon": -42.6047,
       "valor": null,
-      "origem": "sede"
+      "origem": "objeto"
      }
     ],
     "lotes": [],
