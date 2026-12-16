@@ -1,5 +1,5 @@
 {
- "atualizado_em": "15/12/2026 10:56",
+ "atualizado_em": "15/12/2026 20:59",
  "whatsapp": "5527981050392",
  "total_base": 1929,
  "itens": [
@@ -15895,7 +15895,7 @@
    "republicada": {
     "de": "03/12/2026 08:59",
     "para": "17/12/2026 08:59",
-    "detectada_em": "01/12/2026 20:54",
+    "detectada_em": "15/12/2026 20:54",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -16949,7 +16949,7 @@
    "republicada": {
     "de": "03/12/2026 17:10",
     "para": "17/12/2026 08:30",
-    "detectada_em": "03/12/2026 20:54",
+    "detectada_em": "15/12/2026 20:54",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -22868,7 +22868,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "14/12/2026 20:54",
+   "pncp_erro_temporario": "15/12/2026 20:54",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -26574,7 +26574,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "14/12/2026 20:54",
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -32584,10 +32584,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 14/2026",
    "link_sistema": "https://licitanet.com.br/sessao/211298",
@@ -33648,10 +33648,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 536/2027",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98585303005362026",
@@ -33673,7 +33673,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Maricá",
@@ -33681,11 +33681,11 @@
       "lat": -22.9354,
       "lon": -42.8246,
       "valor": 29879767.52,
-      "origem": "sede"
+      "origem": "objeto"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -34732,7 +34732,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -35562,10 +35562,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 77/2026",
    "link_sistema": "",
@@ -35582,8 +35582,8 @@
    "portal": "PNCP",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "estadual",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Cruzeiro",
@@ -35594,8 +35594,153 @@
       "origem": "sede"
      }
     ],
-    "lotes": [],
-    "n_lotes": 0
+    "lotes": [
+     {
+      "num": 1,
+      "descricao": "PLACA DE IDENTIFICAÇÃO PARA OBRA",
+      "valor": 62708.4,
+      "municipios": []
+     },
+     {
+      "num": 2,
+      "descricao": "VARRIÇÃO DE PAVIMENTO PARA RECAPEAMENTO",
+      "valor": 85600.0,
+      "municipios": []
+     },
+     {
+      "num": 3,
+      "descricao": "FRESAGEM DE PAVIMENTO ASFÁLTICO COM ESPESSURA DE ATÉ 5,00 CM, INCLUSIVE ACOMODAÇÃO DE MATERIAL - PARA RECAPEAMENTO ASFÁLTICO",
+      "valor": 1094400.0,
+      "municipios": []
+     },
+     {
+      "num": 4,
+      "descricao": "IMPRIMAÇÃO BETUMINOSA LIGANTE - PARA RECAPEAMENTO ASFÁLTICO",
+      "valor": 1523200.0,
+      "municipios": []
+     },
+     {
+      "num": 5,
+      "descricao": "CONCRETO ASFÁLTICO USINADO A QUENTE - BINDER - PARA RECAPEAMENTO ASFÁLTICO",
+      "valor": 3725304.0,
+      "municipios": []
+     },
+     {
+      "num": 6,
+      "descricao": "RECAPEAMENTO ASFÁLTICO - CAMADA DE ROLAMENTO EM CONCRETO BETUMINOSO USINADO QUENTE - CBUQ",
+      "valor": 4692240.0,
+      "municipios": []
+     },
+     {
+      "num": 7,
+      "descricao": "LIMPEZA DA OBRA - VARRIÇÃO DE PAVIMENTO PARA RECAPEAMENTO (LIMPEZA DE PAVIMENTO)",
+      "valor": 85600.0,
+      "municipios": []
+     },
+     {
+      "num": 8,
+      "descricao": "PLACA DE IDENTIFICAÇÃO DA OBRA - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 62708.4,
+      "municipios": []
+     },
+     {
+      "num": 9,
+      "descricao": "ESCAVAÇÃO E CARGA MECANIZADA EM SOLO DE 1ª CATEGORIA - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 339735.0,
+      "municipios": []
+     },
+     {
+      "num": 10,
+      "descricao": "LASTRO E/OU FUNDAÇÃO EM RACHÃO MANUAL - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 2185194.0,
+      "municipios": []
+     },
+     {
+      "num": 11,
+      "descricao": "BASE BETUMINOSA DE MATERIAIS PROVENIENTES DA FRESAGEM DE PAVIMENTOS ASFÁLTICOS (RAP) RECICLADO EM USINA MÓVEL COM ATÉ 3% DE EMULSÃO MODIFICADA COM POLÍMERO, FORNECIMENTO E APLICAÇÃO (EXCLUSIVE TRANSPORTE) - PAVIMENTAÇÃO ",
+      "valor": 3995650.0,
+      "municipios": []
+     },
+     {
+      "num": 12,
+      "descricao": "COMPACTAÇÃO DO SUBLEITO MÍNIMO DE 95% DO PN - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 221760.0,
+      "municipios": []
+     },
+     {
+      "num": 13,
+      "descricao": "IMPRIMAÇÃO BETUMINOSA IMPERMEABILIZANTE - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 870650.0,
+      "municipios": []
+     },
+     {
+      "num": 14,
+      "descricao": "LASTRO DE PEDRA BRITADA - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 731665.0,
+      "municipios": []
+     },
+     {
+      "num": 15,
+      "descricao": "IMPRIMAÇÃO BETUMINOSA LIGANTE - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 523600.0,
+      "municipios": []
+     },
+     {
+      "num": 16,
+      "descricao": "INA.01 - REVESTIMENTO DE MISTURA ASFÁLTICA TIPO SMA COM POLÍMERO E FIBRA (SEM TRANSPORTE) - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 6971305.0,
+      "municipios": []
+     },
+     {
+      "num": 17,
+      "descricao": "CARGA, DESCARGA E TRANSPORTE DE CONCRETO ASFÁLTICO ATÉ A DISTÂNCIA MÉDIA DE IDA E VOLTA DE 1KM - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 76862.5,
+      "municipios": []
+     },
+     {
+      "num": 18,
+      "descricao": "TRANSPORTE DE CONCRETO ASFÁLTICO ALÉM DO PRIMEIRO KM - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 326177.5,
+      "municipios": []
+     },
+     {
+      "num": 19,
+      "descricao": "Guia pré moldada reta tipo PMSP 100 - fck 25 Mpa - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 927120.0,
+      "municipios": []
+     },
+     {
+      "num": 20,
+      "descricao": "SARJETA OU SARJETÃO MOLDADO NO LOCAL, TIPO PMSP EM CONCRETO COM FCK 25 MPA - P/ PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 679128.0,
+      "municipios": []
+     },
+     {
+      "num": 21,
+      "descricao": "ESCAVAÇÃO E CARGA MECANIZADA EM SOLO DE 1ª CATEGORIA - P/ REPAROS EM PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 102950.0,
+      "municipios": []
+     },
+     {
+      "num": 22,
+      "descricao": "LASTRO DE PEDRA BRITADA - P/ REPAROS EM PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 665150.0,
+      "municipios": []
+     },
+     {
+      "num": 23,
+      "descricao": "IMPRIMAÇÃO BETUMINOSA LIGANTE - P/ REPAROS EM PAVIMENTAÇÃO ASFÁLTICA",
+      "valor": 476000.0,
+      "municipios": []
+     },
+     {
+      "num": 24,
+      "descricao": "RESTAURAÇÃO DE PAVIMENTO ASFÁLTICO COM CONCRETO BETUMINOSO USINADO QUENTE - CBUQ - P/ REPAROS EM PAVIMENTAÇÃO ASFÁLTICA 235.004 REPARO ASFÁLTICO - RESTAURAÇÃO DE PAVIMENTO ASFÁLTICO COM CONCRETO BETUMINOSO USINADO QUENTE",
+      "valor": 5076750.0,
+      "municipios": []
+     }
+    ],
+    "n_lotes": 24
    },
    "resultado": null,
    "fase": "aberta"
@@ -35779,10 +35924,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "objeto",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 134/2026",
    "link_sistema": null,
@@ -35846,10 +35991,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 28/2026",
    "link_sistema": null,
@@ -36659,10 +36804,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 50/2026",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98756503000502026",
@@ -36683,20 +36828,36 @@
    "portal": "Comprasnet",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "multimunicipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Francisco Beltrão",
       "uf": "PR",
       "lat": -26.0817,
       "lon": -53.0535,
-      "valor": 16097311.1,
-      "origem": "sede"
+      "valor": 5365770.366666666,
+      "origem": "lote"
+     },
+     {
+      "nome": "Ponta Grossa",
+      "uf": "PR",
+      "lat": -25.0916,
+      "lon": -50.1668,
+      "valor": 5365770.366666666,
+      "origem": "lote"
+     },
+     {
+      "nome": "Maringá",
+      "uf": "PR",
+      "lat": -23.4205,
+      "lon": -51.9333,
+      "valor": 5365770.366666666,
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -36793,10 +36954,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 47/2026",
    "link_sistema": null,
@@ -36927,10 +37088,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 28/2026",
    "link_sistema": "",
