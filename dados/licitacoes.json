@@ -1,5 +1,5 @@
 {
- "atualizado_em": "21/12/2026 20:57",
+ "atualizado_em": "21/12/2026 22:51",
  "whatsapp": "5527981050392",
  "total_base": 2121,
  "itens": [
@@ -2148,7 +2148,7 @@
    "orgao": "MUNICIPIO DE CORUPA",
    "municipio": "Corupá",
    "uf": "SC",
-   "data": "16/11/2026",
+   "data": "08/12/2026",
    "hora": "09:00",
    "objeto": "Contratação de empresa especializada em obras e serviços de engenharia para executar por empreitada por preço unitário a PAVIMENTAÇÃO, SERVIÇOS COMPLEMENTARES E SINALIZAÇÃO VIÁRIA DA ESTRADA BOA RURAL - ESTRADA FELIPE SCHMIDT + RIO NOVO ALTO, PERTENCENTE AO MUNICÍPIO DE CORUPÁ/SC, COM RECURSOS PROVENIENTES DO GOVERNO DO ESTADO DE SANTA CATARINA - PORTARIA CONJUNTA SGG/SEF/SIE Nº 10/2026 - Nº SGPe SIE 1473/2026, FINANCIAMENTO JUNTO AO BADESC E CONTRAPARTIDA MUNICIPAL - com fornecimento de materiais, mão de obra e equipamentos, conforme memorial descritivo, planilha orçamentária, projetos e demais anexos que fazem parte integrante deste processo.",
    "modalidade": "Concorrência Eletrônica",
@@ -2185,7 +2185,12 @@
    ],
    "link_licitacao": "https://pncp.gov.br/app/editais/83102467000170/2026/80",
    "portal": "PNCP",
-   "republicada": null,
+   "republicada": {
+    "de": "16/11/2026 09:00",
+    "para": "08/12/2026 09:00",
+    "detectada_em": "21/12/2026 22:42",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -5623,7 +5628,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": null,
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -16382,7 +16387,7 @@
    "republicada": {
     "de": "03/12/2026 08:59",
     "para": "17/12/2026 08:59",
-    "detectada_em": "17/12/2026 21:01",
+    "detectada_em": "21/12/2026 22:42",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -16731,7 +16736,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": null,
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -17488,7 +17493,7 @@
    "republicada": {
     "de": "03/12/2026 17:10",
     "para": "17/12/2026 08:30",
-    "detectada_em": "17/12/2026 21:01",
+    "detectada_em": "21/12/2026 22:42",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -18365,7 +18370,7 @@
    "republicada": {
     "de": "04/12/2026 08:45",
     "para": "18/12/2026 08:45",
-    "detectada_em": "18/12/2026 20:54",
+    "detectada_em": "21/12/2026 22:42",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -18491,7 +18496,7 @@
    "link_pncp": "https://pncp.gov.br/app/editais/18313866000118/2026/89",
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/119213",
    "links_extra": [],
-   "situacao": "Suspensa",
+   "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
@@ -20033,7 +20038,7 @@
    "links_extra": [],
    "situacao": "Divulgada no PNCP",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -20099,7 +20104,7 @@
     ],
     "atualizado_em": "18/12/2026 20:56"
    },
-   "fase": "julgamento"
+   "fase": "aberta"
   },
   {
    "id": "EFF-8251822",
@@ -22405,7 +22410,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": null,
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -22942,7 +22947,7 @@
    "links_extra": [],
    "situacao": "Divulgada no PNCP",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -23650,7 +23655,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 20:54",
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -26473,7 +26478,7 @@
    "link_pncp": "https://pncp.gov.br/app/editais/44847663000111/2026/1032",
    "link_origem": "https://pncp.gov.br/app/editais/44847663000111/2026/1032",
    "links_extra": [],
-   "situacao": "Suspensa",
+   "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
@@ -32153,9 +32158,9 @@
    "link_pncp": "https://pncp.gov.br/app/editais/13937032000160/2026/3136",
    "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1101556",
    "links_extra": [],
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -32593,7 +32598,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 20:54",
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -32739,7 +32744,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 20:54",
+   "pncp_erro_temporario": "21/12/2026 22:42",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
