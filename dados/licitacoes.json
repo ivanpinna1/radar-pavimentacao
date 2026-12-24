@@ -1,5 +1,5 @@
 {
- "atualizado_em": "23/12/2026 11:11",
+ "atualizado_em": "24/12/2026 09:40",
  "whatsapp": "5527981050392",
  "total_base": 2178,
  "itens": [
@@ -2090,7 +2090,7 @@
    "republicada": {
     "de": "16/11/2026 09:00",
     "para": "08/12/2026 09:00",
-    "detectada_em": "21/12/2026 22:42",
+    "detectada_em": "24/12/2026 09:34",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -5525,7 +5525,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -16489,7 +16489,7 @@
    "republicada": {
     "de": "03/12/2026 08:59",
     "para": "17/12/2026 08:59",
-    "detectada_em": "21/12/2026 22:42",
+    "detectada_em": "24/12/2026 09:34",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -16646,7 +16646,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -17496,7 +17496,7 @@
    "republicada": {
     "de": "03/12/2026 17:10",
     "para": "17/12/2026 08:30",
-    "detectada_em": "21/12/2026 22:42",
+    "detectada_em": "24/12/2026 09:34",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -18221,7 +18221,7 @@
    "republicada": {
     "de": "04/12/2026 08:45",
     "para": "18/12/2026 08:45",
-    "detectada_em": "21/12/2026 22:42",
+    "detectada_em": "24/12/2026 09:34",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -22439,7 +22439,7 @@
    "situacao": "Suspensa",
    "observacao": null,
    "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -23001,7 +23001,7 @@
    "republicada": {
     "de": "09/12/2026 13:00",
     "para": "30/12/2026 13:00",
-    "detectada_em": "09/12/2026 20:55",
+    "detectada_em": "24/12/2026 09:34",
     "fonte": "PNCP"
    },
    "abrangencia": {
@@ -23591,7 +23591,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -26984,7 +26984,7 @@
    "orgao": "PREFEITURA MUNICIPAL DE JABORÁ",
    "municipio": "Jaborá",
    "uf": "SC",
-   "data": "15/12/2026",
+   "data": "17/12/2026",
    "hora": "08:29",
    "objeto": "Contratação de empresa para Execução de drenagem e pavimentação asfáltica da Estrada Alto Andrade, compreendendo o trecho desde o início da área rural até o Centro Comunitário da Comunidade Alto Andrade, com aproximadamente 1.475,64 metros, incluindo fornecimento de material e mão de obra, conforme detalhamentos em projeto, memorial descritivo e planilhas, através de recursos do Programa Estrada Boa Rural do Governo do Estado de Santa Catarina (Portaria Conjunta SEGOV/SEF/SIE nº 23/2026), de acordo com as condições e exigências estabelecidas neste Edital e Anexos.",
    "modalidade": "Concorrência Eletrônica",
@@ -27025,7 +27025,12 @@
    ],
    "link_licitacao": "https://www.portaldecompraspublicas.com.br/processos/sc/prefeitura-municipal-de-jaborá-1422/p-468-2026-2026-529101",
    "portal": "Compraspublicas",
-   "republicada": null,
+   "republicada": {
+    "de": "15/12/2026 08:29",
+    "para": "17/12/2026 08:29",
+    "detectada_em": "24/12/2026 09:34",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -32678,7 +32683,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -32751,7 +32756,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "21/12/2026 22:42",
+   "pncp_erro_temporario": "24/12/2026 09:34",
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -33200,7 +33205,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8309115",
@@ -33263,7 +33268,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8172413",
@@ -33326,7 +33331,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8245736",
@@ -33393,7 +33398,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8245738",
@@ -33460,7 +33465,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8244560",
@@ -33527,7 +33532,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8302816",
@@ -33594,7 +33599,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8307686",
@@ -33661,7 +33666,7 @@
     "n_lotes": 1
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8241923",
@@ -33798,7 +33803,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "aberta"
+   "fase": "julgamento"
   },
   {
    "id": "EFF-8316407",
@@ -36413,10 +36418,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 68/2026",
    "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]qYkv52CkogvrnB3lMRWEr0Yxmbktr8t7zgrRzXjBaVu/0K42xHz7L7Amt64nsRnOgt3TiOTuVfLXKihgXJ/Zph5I2/YVfIwtb7ECWMOKcws=",
@@ -38418,10 +38423,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 25/2027",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98486503000252027",
@@ -38639,10 +38644,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 15/2026",
    "link_sistema": "",
@@ -38660,7 +38665,7 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Franco da Rocha",
@@ -38668,11 +38673,11 @@
       "lat": -23.3229,
       "lon": -46.729,
       "valor": 62296011.38,
-      "origem": "sede"
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -38702,10 +38707,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 16/2026",
    "link_sistema": "",
@@ -38722,20 +38727,28 @@
    "portal": "PNCP",
    "republicada": null,
    "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
+    "tipo": "multimunicipal",
+    "esfera": "estadual",
     "municipios": [
      {
       "nome": "Franco da Rocha",
       "uf": "SP",
       "lat": -23.3229,
       "lon": -46.729,
-      "valor": 20694128.55,
-      "origem": "sede"
+      "valor": 10347064.275,
+      "origem": "lote"
+     },
+     {
+      "nome": "Dourado",
+      "uf": "SP",
+      "lat": -22.1044,
+      "lon": -48.3178,
+      "valor": 10347064.275,
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -38767,10 +38780,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 6/2026",
    "link_sistema": "https://bllcompras.com/Process/ProcessView?param1=[gkz]wF0YiiBlJlmeiQLIQbjsnih2cu_AC1WBts7VS0QNlTCJFkCq4GsRGJ/EwQpumigooauvYQgdhIi6DLNjo_i4vC6rUGJimr6EFSIaalH6VZ8=",
@@ -39411,10 +39424,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 1/2026",
    "link_sistema": "https://www.portaldecompraspublicas.com.br/processos/MG/Servico-Autonomo-de-Agua-e-Esgoto-Saae-de-Bocaiuva-5525/CPMP-001-2026-2026-533253",
@@ -40044,10 +40057,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "objeto",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 9/2026",
    "link_sistema": "",
@@ -40735,10 +40748,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 8/2026",
    "link_sistema": "",
@@ -41003,7 +41016,7 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
+   "criterio": "Menor preço",
    "regime": null,
    "regime_fonte": null,
    "regime_grupo": null,
@@ -41204,10 +41217,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "objeto",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "PE 176/2027",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98659505001762026",
@@ -41405,10 +41418,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Maior desconto",
+   "regime": "Empreitada por preço global",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 33/2026",
    "link_sistema": null,
@@ -42428,10 +42441,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Fechado",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Empreitada por preço unitário",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Regime padrão (empreitada/tarefa)",
    "docs_antecipados": null,
    "edital_sigla": "CE 31/2027",
    "link_sistema": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93363503000312026",
@@ -42453,19 +42466,19 @@
    "republicada": null,
    "abrangencia": {
     "tipo": "municipal",
-    "esfera": "municipal",
+    "esfera": "estadual",
     "municipios": [
      {
-      "nome": "São Paulo",
+      "nome": "Itápolis",
       "uf": "SP",
-      "lat": -23.5329,
-      "lon": -46.6395,
+      "lat": -21.5942,
+      "lon": -48.8149,
       "valor": 13784562.25,
-      "origem": "sede"
+      "origem": "lote"
      }
     ],
     "lotes": [],
-    "n_lotes": 0
+    "n_lotes": 1
    },
    "resultado": null,
    "fase": "aberta"
@@ -42636,10 +42649,10 @@
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
-   "criterio": null,
-   "regime": null,
-   "regime_fonte": null,
-   "regime_grupo": null,
+   "criterio": "Menor preço",
+   "regime": "Contratação integrada",
+   "regime_fonte": "edital (PNCP)",
+   "regime_grupo": "Contratação integrada",
    "docs_antecipados": "Não",
    "edital_sigla": "CE 136/2026",
    "link_sistema": "",
