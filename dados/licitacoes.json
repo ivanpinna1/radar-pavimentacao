@@ -1,5 +1,5 @@
 {
- "atualizado_em": "25/12/2026 10:31",
+ "atualizado_em": "25/12/2026 13:23",
  "whatsapp": "5527981050392",
  "total_base": 2218,
  "itens": [
@@ -5514,7 +5514,7 @@
    "orgao": "MUNICIPIO DE BARRETOS",
    "municipio": "Barretos",
    "uf": "SP",
-   "data": "18/11/2026",
+   "data": "31/12/2026",
    "hora": "09:00",
    "objeto": "execução de conservação e manutenção pontual da infraestrutura urbana de vias públicas — reparos emergenciais asfálticos (tapa-buraco), pavimentação, sistemas de microdrenagem e drenagem, cobertura vegetal e equipamentos comunitários no Município da Estância Turística de Barretos/SP, compreendendo serviços de pavimentação e recapeamento asfáltico (inclusive fresagem, reciclagem de pavimento e camada de rolamento em CBUQ), drenagem de águas pluviais (galerias, guias, sarjetas, poços de visita e bocas de lobo) e execução de calçadas",
    "modalidade": "Concorrência Eletrônica",
@@ -5524,13 +5524,13 @@
    "valor_obs": null,
    "classe": "SIM",
    "justificativa": "itens da compra no PNCP: itens=1 asfalto=1 bloco/concreto=0",
-   "link_pncp": "https://pncp.gov.br/app/editais/44780609000104/2026/396",
+   "link_pncp": "https://pncp.gov.br/app/editais/44780609000104/2026/457",
    "link_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/2lQM21jXzAQNH1ED",
    "links_extra": [],
-   "situacao": "Suspensa",
+   "situacao": "Revogada",
    "observacao": null,
-   "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "24/12/2026 20:54",
+   "situacao_alerta": "Revogada",
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -5546,7 +5546,7 @@
    "links": [
     {
      "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/44780609000104/2026/396"
+     "url": "https://pncp.gov.br/app/editais/44780609000104/2026/457"
     },
     {
      "tipo": "Portal de compras",
@@ -5555,7 +5555,12 @@
    ],
    "link_licitacao": "https://licitamaisbrasil.com.br/detalhes-do-edital/2lQM21jXzAQNH1ED",
    "portal": "Licita Mais",
-   "republicada": null,
+   "republicada": {
+    "de": "18/11/2026 09:00",
+    "para": "31/12/2026 09:00",
+    "detectada_em": "25/12/2026 13:18",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -5607,7 +5612,7 @@
     ],
     "atualizado_em": "04/12/2026 21:00"
    },
-   "fase": "aberta"
+   "fase": "concluida"
   },
   {
    "id": "PNCP-46319000000150-1-000424-2026",
@@ -16644,103 +16649,6 @@
    "fase": "julgamento"
   },
   {
-   "id": "PNCP-18186056000148-1-000075-2026",
-   "titulo": "Edital 0000002/2026",
-   "orgao": "MUNICIPIO DE JACUI",
-   "municipio": "Jacuí",
-   "uf": "MG",
-   "data": "03/12/2026",
-   "hora": "09:00",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRAS DE IMPLANTAÇÃO E PAVIMENTAÇÃO ASFÁLTICA EM CONCRETO BETUMINOSO USINADO A QUENTE (CBUQ) NA ESTRADA VICINAL DE ACESSO ENTRE OS MUNICÍPIOS DE JACUÍ/MG E MONTE SANTO DE MINAS/MG, COMPREENDENDO O TRECHO DA ESTACA E-0 À ESTACA E-75, LOCALIZADO NA ZONA RURAL DO MUNICÍPIO DE JACUÍ, COM RECURSOS PROVENIENTES DA TRANSFERÊNCIA ESPECIAL Nº 1301001830/2026, CONFORME PROJETOS, PLANILHAS, MEMORIAL DESCRITIVO, TERMO DE REFERÊNCIA E DEMAIS DOCUMENTOS",
-   "modalidade": "Concorrência Eletrônica",
-   "srp": false,
-   "valor_estimado": 1075850.84,
-   "fonte_valor": "PNCP",
-   "valor_obs": null,
-   "classe": "SIM",
-   "justificativa": "Implantação e pavimentação asfáltica em CBUQ",
-   "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/75",
-   "link_origem": "https://app2.ammlicita.org.br/pesquisa/117664",
-   "links_extra": [],
-   "situacao": "Suspensa",
-   "observacao": null,
-   "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "24/12/2026 20:54",
-   "forma": "Eletrônica",
-   "modo_disputa": "Aberto",
-   "criterio": "Menor preço",
-   "regime": "Empreitada por preço global",
-   "regime_fonte": "edital (PNCP)",
-   "regime_grupo": "Regime padrão (empreitada/tarefa)",
-   "docs_antecipados": null,
-   "edital_sigla": "CE 0/2026",
-   "link_sistema": null,
-   "link_edital": null,
-   "lat": -21.0137,
-   "lon": -46.7359,
-   "links": [
-    {
-     "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/18186056000148/2026/75"
-    },
-    {
-     "tipo": "Portal de compras",
-     "url": "https://app2.licitardigital.com.br/pesquisa/117664"
-    },
-    {
-     "tipo": "Portal de compras",
-     "url": "https://app2.ammlicita.org.br/pesquisa/117664"
-    }
-   ],
-   "link_licitacao": "https://app2.licitardigital.com.br/pesquisa/117664",
-   "portal": "Licitar Digital",
-   "republicada": null,
-   "abrangencia": {
-    "tipo": "municipal",
-    "esfera": "municipal",
-    "municipios": [
-     {
-      "nome": "Jacuí",
-      "uf": "MG",
-      "lat": -21.0137,
-      "lon": -46.7359,
-      "valor": 1075850.84,
-      "origem": "sede"
-     }
-    ],
-    "lotes": [],
-    "n_lotes": 0
-   },
-   "resultado": {
-    "status": "em julgamento",
-    "checagens": [
-     {
-      "em": "04/12/2026",
-      "status": "em julgamento"
-     },
-     {
-      "em": "11/12/2026",
-      "status": "em julgamento"
-     },
-     {
-      "em": "18/12/2026",
-      "erro": "pncp indisponível"
-     }
-    ],
-    "n_itens": 12,
-    "itens_com_resultado": 0,
-    "valor_homologado": null,
-    "valor_estimado": 1075850.84,
-    "desconto_pct": null,
-    "vencedores": [],
-    "situacoes_itens": [
-     "em andamento"
-    ],
-    "atualizado_em": "11/12/2026 20:57"
-   },
-   "fase": "aberta"
-  },
-  {
    "id": "EFF-8250289",
    "titulo": "222026",
    "orgao": "PREFEITURA MUNICIPAL DE BORACÉIA - SP",
@@ -22419,7 +22327,7 @@
    "orgao": "MUNICIPIO DE JACUI",
    "municipio": "Jacuí",
    "uf": "MG",
-   "data": "09/12/2026",
+   "data": "01/02/2027",
    "hora": "09:00",
    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE OBRAS DE IMPLANTAÇÃO E PAVIMENTAÇÃO ASFÁLTICA EM CONCRETO BETUMINOSO USINADO A QUENTE (CBUQ) NA RUA NELSON MANOEL DA SILVA, NO MUNICÍPIO DE JACUÍ/MG, EM CONFORMIDADE COM OS PROJETOS, PLANILHAS ORÇAMENTÁRIAS, MEMORIAL DESCRITIVO, TERMO DE REFERÊNCIA E DEMAIS DOCUMENTOS INTEGRANTES DO PRESENTE EDITAL",
    "modalidade": "Concorrência Eletrônica",
@@ -22429,13 +22337,13 @@
    "valor_obs": null,
    "classe": "SIM",
    "justificativa": "Implantação e pavimentação asfáltica em CBUQ",
-   "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/76",
+   "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/87",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/117806",
    "links_extra": [],
-   "situacao": "Suspensa",
+   "situacao": "Divulgada no PNCP",
    "observacao": null,
-   "situacao_alerta": "Suspensa",
-   "pncp_erro_temporario": "24/12/2026 20:54",
+   "situacao_alerta": null,
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -22451,7 +22359,7 @@
    "links": [
     {
      "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/18186056000148/2026/76"
+     "url": "https://pncp.gov.br/app/editais/18186056000148/2026/87"
     },
     {
      "tipo": "Portal de compras",
@@ -22464,7 +22372,12 @@
    ],
    "link_licitacao": "https://app2.licitardigital.com.br/pesquisa/117806",
    "portal": "Licitar Digital",
-   "republicada": null,
+   "republicada": {
+    "de": "09/12/2026 09:00",
+    "para": "01/02/2027 09:00",
+    "detectada_em": "25/12/2026 13:18",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -22987,7 +22900,7 @@
    "links_extra": [],
    "situacao": "Divulgada no PNCP",
    "observacao": null,
-   "situacao_alerta": "Suspensa",
+   "situacao_alerta": null,
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
@@ -23689,13 +23602,13 @@
    "valor_obs": null,
    "classe": "SIM",
    "justificativa": "Recapeamento asfáltico em CBUQ em dois trechos",
-   "link_pncp": "https://pncp.gov.br/app/editais/55354302000150/2026/211",
+   "link_pncp": "https://pncp.gov.br/app/editais/55354302000150/2026/216",
    "link_origem": "https://app2.licitardigital.com.br/pesquisa/119719",
    "links_extra": [],
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "24/12/2026 20:54",
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -23711,7 +23624,7 @@
    "links": [
     {
      "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/55354302000150/2026/211"
+     "url": "https://pncp.gov.br/app/editais/55354302000150/2026/216"
     },
     {
      "tipo": "Portal de compras",
@@ -32627,7 +32540,7 @@
    "orgao": "PREFEITURA MUNICIPAL DE RIO PARDO DE MINAS",
    "municipio": "Rio Pardo de Minas",
    "uf": "MG",
-   "data": "22/12/2026",
+   "data": "23/12/2026",
    "hora": "09:00",
    "objeto": "Contratação de empresa especializada destinada a execução da obra de implantação de trevo e melhorias em vias urbanas na entrada da cidade de Rio Pardo de Minas/MG, conforme Plano de Ação: 09032024-072982/2024; Emenda Parlamentar: 164979; Modalidade: Transferência Especial da União.",
    "modalidade": "Concorrência Eletrônica",
@@ -32637,7 +32550,7 @@
    "valor_obs": null,
    "classe": "SIM",
    "justificativa": "itens da compra no PNCP: itens=68 asfalto=26 bloco/concreto=0",
-   "link_pncp": "https://pncp.gov.br/app/editais/24212862000146/2026/127",
+   "link_pncp": "https://pncp.gov.br/app/editais/24212862000146/2026/129",
    "link_origem": "https://www.portaldecompraspublicas.com.br/processos/mg/prefeitura-municipal-de-rio-pardo-de-minas-1408/p-13-2026-2026-528747",
    "links_extra": [
     "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Rio-Pardo-de-Minas-1408/CPMP-13-2026-2026-528747"
@@ -32645,7 +32558,7 @@
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "24/12/2026 20:54",
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -32661,7 +32574,7 @@
    "links": [
     {
      "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/24212862000146/2026/127"
+     "url": "https://pncp.gov.br/app/editais/24212862000146/2026/129"
     },
     {
      "tipo": "Portal de compras",
@@ -32674,7 +32587,12 @@
    ],
    "link_licitacao": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Rio-Pardo-de-Minas-1408/CPMP-13-2026-2026-528747",
    "portal": "Compraspublicas",
-   "republicada": null,
+   "republicada": {
+    "de": "22/12/2026 09:00",
+    "para": "23/12/2026 09:00",
+    "detectada_em": "25/12/2026 13:18",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -32773,7 +32691,7 @@
    "orgao": "PREFEITURA MUNICIPAL DE JACUÍ",
    "municipio": "Jacuí",
    "uf": "MG",
-   "data": "22/12/2026",
+   "data": "12/01/2027",
    "hora": "09:00",
    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE OBRAS DE IMPLANTAÇÃO DE PAVIMENTAÇÃO ASFÁLTICA NA ESTRADA VICINAL LMG-837, TRECHO QUE LIGA O MUNICÍPIO DE JACUÍ/MG AO MUNICÍPIO DE FORTALEZA DE MINAS/MG, INCLUINDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS INSUMOS NECESSÁRIOS À COMPLETA EXECUÇÃO DOS SERVIÇOS, CONFORME PROJETO, MEMORIAL DESCRITIVO E DEMAIS DOCUMENTOS TÉCNICOS, NO ÂMBITO DO CONTRATO DE REPASSE Nº 947447/2023/MIDR/CAIXA, CELEBRADO COM O MINISTÉRIO DA INTE",
    "modalidade": "Concorrência Eletrônica",
@@ -32783,13 +32701,13 @@
    "valor_obs": null,
    "classe": "SIM",
    "justificativa": "Implantação de pavimentação asfáltica em estrada vicinal",
-   "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/80",
+   "link_pncp": "https://pncp.gov.br/app/editais/18186056000148/2026/82",
    "link_origem": "https://app2.ammlicita.org.br/pesquisa/119457",
    "links_extra": [],
    "situacao": "Divulgada no PNCP",
    "observacao": null,
    "situacao_alerta": null,
-   "pncp_erro_temporario": "24/12/2026 20:54",
+   "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
    "criterio": "Menor preço",
@@ -32805,7 +32723,7 @@
    "links": [
     {
      "tipo": "PNCP",
-     "url": "https://pncp.gov.br/app/editais/18186056000148/2026/80"
+     "url": "https://pncp.gov.br/app/editais/18186056000148/2026/82"
     },
     {
      "tipo": "Portal de compras",
@@ -32818,7 +32736,12 @@
    ],
    "link_licitacao": "https://app2.licitardigital.com.br/pesquisa/119457",
    "portal": "Licitar Digital",
-   "republicada": null,
+   "republicada": {
+    "de": "22/12/2026 09:00",
+    "para": "12/01/2027 09:00",
+    "detectada_em": "25/12/2026 13:18",
+    "fonte": "PNCP"
+   },
    "abrangencia": {
     "tipo": "municipal",
     "esfera": "municipal",
@@ -32836,7 +32759,7 @@
     "n_lotes": 0
    },
    "resultado": null,
-   "fase": "julgamento"
+   "fase": "aberta"
   },
   {
    "id": "EFF-8301520",
@@ -34987,9 +34910,9 @@
    "link_pncp": "https://pncp.gov.br/app/editais/83102277000152/2026/624",
    "link_origem": "https://intranet2.itajai.sc.gov.br/licitacoes/usuario-externo",
    "links_extra": [],
-   "situacao": "Divulgada no PNCP",
+   "situacao": "Suspensa",
    "observacao": null,
-   "situacao_alerta": null,
+   "situacao_alerta": "Suspensa",
    "pncp_erro_temporario": null,
    "forma": "Eletrônica",
    "modo_disputa": "Aberto",
